@@ -20,7 +20,6 @@ def start(message):
     bot.send_message(message.chat.id, "Привет! Помогу тебе с поиском фильма")
 
 # бот все время проверяет: не пришло ли новое сообщение
-bot.polling(none_stop=True)
 
 # функция для получения данных с БД
 def search_movie(title):
@@ -71,3 +70,5 @@ def callback(call):
         bot.send_message(call.message.chat.id, 'Ищу рандомный фильм.....')
     elif call.data == 'top':
         bot.send_message(call.message.chat.id, 'Составляю топ-10 фильмов')
+
+bot.polling()
