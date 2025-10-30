@@ -1,9 +1,10 @@
 # подключение в скрипт билиотеки
 from telebot import *
 import requests
+import os
 
 # токен
-token = '8383835624:AAEe7iIOs0FHW0HRY9krf9CljdLvTyAz8UY'
+token = os.getenv("BOT_TOKEN")
 # создание объекта бота в коде (как-будто клон бота
 # из телеграмма, но для Питона)
 bot = telebot.TeleBot(token)
